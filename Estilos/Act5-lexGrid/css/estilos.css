@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#020c1b;
+    border-bottom: 3px solid #64ffda;
+    padding: 2px 50px;
+}
+
+header .logo h1{
+	color:#64ffda;
+	padding: 20px 50px;
+}
+
+header nav ul{
+	list-style:none;
+	display:flex;
+	gap:20px;
+}
+
+header nav a{
+	text-decoration:none;
+	color:white;
+	font-weight: bold;
+	transition: color 1s;
+}
+
+header nav a:hover{
+	color:#64ffda;
+}
+
+div.titulo{
+	color:#64ffda;
+	padding: 20px 50px;
+}
+
