@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="stylesheet" href="./css/estilos.css">
-	<title>Document</title>
+	<title>CineFlex</title>
 </head>
 <body>
 	<header>
@@ -12,19 +12,78 @@
 			<ul>
 				<li><a href="#">Estrenos</a></li>
 				<li><a href="#">Series</a></li>
-				<li><a href="#">Peliculas</a></li>
-				<li><a href="https://www.iesmedinaazahara.es/">Mi lista</a></li>
+				<li><a href="#">Películas</a></li>
+				<li><a href="https://www.iesmedinaazahara.es/">Mi Lista</a></li>
 			</ul>
 		</nav>
-	<div class="logo">
-		<h1>CineFlex</h1>
-	</div>
-</header>
-	<main>
-		
-		<div class="titulo">
-			<h2>Cine sin limites</h2>
-			<p>TYFGiygigfytgfoygtfwyigfeyigflefowirguil irgwirg y</p>
+		<div class="logo">
+			<h1>CINEFLEX</h1>
 		</div>
+	</header>
+
+	<main>
+		<section class="seccion1">
+
+			<!-- columna 1: formulario -->
+			<div class="formulario">
+				<h3>Crea tu cuenta</h3>
+				<form>
+					<label for="correo">Correo Electrónico</label>
+					<input type="email" id="correo" placeholder="ejemplo@mail.com">
+
+					<label for="clave">Contraseña</label>
+					<input type="password" id="clave" placeholder="******">
+
+					<div class="condiciones">
+						<input type="checkbox" id="acepto">
+						<label for="acepto">Acepto condiciones</label>
+					</div>
+
+					<button type="submit">Registrarse</button>
+				</form>
+			</div>
+
+			<!-- columna 2: titulo y texto -->
+			<div class="titulo">
+				<h2>Cine sin límites.</h2>
+				<p>Disfruta donde quieras. Cancela cuando quieras. Las mejores series y películas exclusivas te esperan aquí.</p>
+			</div>
+		</section>
+
+		<!-- seccion 2: peliculas -->
+		<section class="seccion2">
+			<h2>Nuevos Lanzamientos</h2>
+			<div class="grid-tarjeta">
+				<div class="tarjeta">
+					<img src="img/peli1.jpg" alt="Interstellar">
+					<h3>Interestelar</h3>
+					<p>Ciencia Ficcion</p>
+					<a href="#">Ver trailer</a>
+				</div>
+
+				<div class="tarjeta">
+					<img src="img/peli2.jpg" alt="Joker">
+					<h3>Joker</h3>
+					<p>Drama</p>
+					<a href="#">Ver trailer</a>
+				</div>
+
+				<div class="tarjeta">
+					<img src="img/peli3.jpg" alt="Dune">
+					<h3>Dune</h3>
+					<p>Aventura</p>
+					<a href="#">Ver trailer</a>
+				</div>
+
+				<div class="tarjeta">
+					<img src="img/peli4.jpg" alt="Avatar">
+					<h3>Avatar</h3>
+					<p>Fantastico</p>
+					<a href="#">Ver trailer</a>
+				</div>
+				
+			</div>
+		</section>
+	</main>
 </body>
 </html>
