@@ -1,8 +1,21 @@
+/*
+  display: flex: pone los elementos en fila
+  flex-direction: column: los pone uno debajo de otro
+  justify-content: space-between: uno a cada lado
+  align-items: center: los centra
+  gap: espacio entre los elementos
+  display: grid: hace una cuadrícula
+  grid-template-columns: las columnas (1fr 2fr: la segunda es el doble de ancha)
+*/
+
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
 }
+/*
+Lo de arriba va siempre antes que nada
+*/
 
 body {
 	font-family: "Trebuchet MS", sans-serif;
@@ -11,123 +24,81 @@ body {
 
 /* CABECERA */
 header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color:#020c1b;
-    border-bottom: 3px solid #64ffda;
-    padding: 20px 50px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #020c1b;
+	border-bottom: 3px solid #64ffda;
+	padding: 20px 50px;
 }
 
-header .logo h1{
-	color:#64ffda;
+header .logo h1 {
+	color: #64ffda;
 	letter-spacing: 2px;
 }
 
-header nav ul{
-	list-style:none;
-	display:flex;
-	gap:20px;
+/* menú en fila */
+header nav ul {
+	list-style-type: none;
+	display: flex;
+	gap: 20px;
 }
 
-header nav a{
-	text-decoration:none;
-	color:white;
+header nav a {
+	text-decoration: none;
+	color: white;
 	font-weight: bold;
-	transition: color 1s;
 }
 
-header nav a:hover{
-	color:#64ffda;
+/* cambia de color al pasar el ratón */
+header nav a:hover {
+	color: #64ffda;
 }
 
 /* SECCION 1: dos columnas con grid */
-.seccion1{
-	display:grid;
+.seccion1 {
+	display: grid;
 	grid-template-columns: 1fr 2fr;
 	gap: 50px;
-	align-items: center;
 	padding: 60px 100px;
 }
 
-/* tarjeta blanca del formulario */
-.formulario{
-	display:flex;
-	flex-direction:column;
-	align-items:center;
-	background-color: white;
-	padding: 25px;
-	border-radius: 8px;
-	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+/* formulario centrado */
+.formulario {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 }
 
-.formulario h3{
+.formulario h3 {
 	margin-bottom: 25px;
 }
 
-form{
-	display:flex;
-	flex-direction:column;
+/* los campos uno debajo de otro y centrados */
+form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 	width: 100%;
 }
 
-
-/* checkbox y su texto en la misma linea */
-.condiciones{
-	display: flex;
-	align-items: center;
-	gap: 8px;
-	margin-bottom: 18px;
-}
-
-.condiciones input,
-.condiciones label{
-	margin: 0;
-	font-size: 13px;
-	font-weight: normal;
-}
-
-button{
-	background-color: #d63384;
-	color: white;
-	font-weight: bold;
-	padding: 12px;
-	border: none;
-	border-radius: 5px;
-	cursor: pointer;
-}
-
-/* titulo y texto de la derecha */
-div.titulo h2{
-	color: #112240;
-	font-size: 40px;
-	margin-bottom: 25px;
-}
-
-div.titulo p{
-	color: #555;
-	line-height: 1.6;
+/* casilla de las condiciones */
+.condiciones {
+	margin-top: 10px;
 }
 
 /* SECCION 2: tarjetas de peliculas */
-.seccion2{
+.seccion2 {
 	padding: 40px 100px;
 }
 
-.seccion2 h2{
+.seccion2 h2 {
 	margin-bottom: 20px;
 }
 
 /* 2 columnas, asi salen 2x2 */
-.grid-tarjeta{
-	display:grid;
+.grid-tarjeta {
+	display: grid;
 	grid-template-columns: 1fr 1fr;
 	gap: 3px;
-}
-
-/* la imagen ocupa todo el ancho de la tarjeta */
-.tarjeta img{
-	width: 100%;
-	height: 250px;
-	object-fit: cover;
 }
