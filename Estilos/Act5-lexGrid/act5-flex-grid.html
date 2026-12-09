@@ -11,17 +11,19 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" href="./css/estilos.css">
-	<title>CineFlex</title>
+	<link rel="stylesheet" href="css/estilos.css">
+	<title>Examen RA1 y RA2 – Carlos Padilla</title>
 </head>
 <body>
-	<header>
+	<!-- cabecera con el menu y el titulo -->
+	<header id="arriba">
 		<nav>
 			<ul>
 				<li><a href="#">Estrenos</a></li>
 				<li><a href="#">Series</a></li>
 				<li><a href="#">Películas</a></li>
-				<li><a href="https://www.iesmedinaazahara.es/">Mi Lista</a></li>
+				<!-- este se abre en otra ventana -->
+				<li><a href="https://www.iesmedinaazahara.es/" target="_blank">Mi Lista</a></li>
 			</ul>
 		</nav>
 		<div class="logo">
@@ -30,66 +32,70 @@
 	</header>
 
 	<main>
+		<!-- seccion 1: formulario y texto -->
 		<section class="seccion1">
-
-			<!-- columna 1: formulario -->
 			<div class="formulario">
 				<h3>Crea tu cuenta</h3>
-				<form>
+				<form method="post">
 					<label for="correo">Correo Electrónico</label>
-					<input type="email" id="correo" placeholder="ejemplo@mail.com">
+					<input type="email" id="correo" class="caja" placeholder="ejemplo@mail.com" required>
 
 					<label for="clave">Contraseña</label>
-					<input type="password" id="clave" placeholder="******">
+					<input type="password" id="clave" class="caja" placeholder="******" required>
 
-					<div class="condiciones">
-						<input type="checkbox" id="acepto">
-						<label for="acepto">Acepto condiciones</label>
-					</div>
+					<input type="checkbox" id="acepto">
+					<label for="acepto">Acepto condiciones</label>
+
+					<input type="submit" value="Registrarse" class="registrarse">
 				</form>
 			</div>
 
-			<!-- columna 2: titulo y texto -->
-			<div class="titulo">
+			<div class="texto">
 				<h2>Cine sin límites.</h2>
 				<p>Disfruta donde quieras. Cancela cuando quieras. Las mejores series y películas exclusivas te esperan aquí.</p>
 			</div>
 		</section>
 
-		<!-- seccion 2: peliculas -->
+		<!-- seccion 2: las peliculas -->
 		<section class="seccion2">
 			<h2>Nuevos Lanzamientos</h2>
-			<div class="grid-tarjeta">
-				<div class="tarjeta">
-					<img src="img/peli1.jpg" alt="Interstellar">
-					<h3>Interestelar</h3>
-					<p>Ciencia Ficcion</p>
-					<a href="#">Ver trailer</a>
-				</div>
 
-				<div class="tarjeta">
+			<div class="peliculas">
+				<article class="tarjeta">
+					<img src="img/peli1.jpg" alt="Interstellar">
+					<h3>Interstellar</h3>
+					<p class="genero">Ciencia Ficción</p>
+					<a href="#" class="trailer">Ver Trailer</a>
+				</article>
+
+				<article class="tarjeta">
 					<img src="img/peli2.jpg" alt="Joker">
 					<h3>Joker</h3>
-					<p>Drama</p>
-					<a href="#">Ver trailer</a>
-				</div>
+					<p class="genero">Drama</p>
+					<a href="#" class="trailer">Ver Trailer</a>
+				</article>
 
-				<div class="tarjeta">
+				<article class="tarjeta">
 					<img src="img/peli3.jpg" alt="Dune">
 					<h3>Dune</h3>
-					<p>Aventura</p>
-					<a href="#">Ver trailer</a>
-				</div>
+					<p class="genero">Aventura</p>
+					<a href="#" class="trailer">Ver Trailer</a>
+				</article>
 
-				<div class="tarjeta">
+				<article class="tarjeta">
 					<img src="img/peli4.jpg" alt="Avatar">
 					<h3>Avatar</h3>
-					<p>Fantastico</p>
-					<a href="#">Ver trailer</a>
-				</div>
-
+					<p class="genero">Fantasía</p>
+					<a href="#" class="trailer">Ver Trailer</a>
+				</article>
 			</div>
 		</section>
 	</main>
+
+	<!-- pie de pagina, el enlace vuelve a la cabecera -->
+	<footer>
+		<p>© 2026 CineFlex SMR - Todos los derechos reservados.</p>
+		<a href="#arriba">Volver arriba</a>
+	</footer>
 </body>
 </html>
