@@ -1,0 +1,56 @@
+/* todo a 0 y el tamaño incluye padding y borde */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* grid de 3 columnas, cada zona tiene un nombre */
+.contenedor {
+	display: grid;
+	grid-template-columns: 1fr 4fr 1fr;
+	grid-template-areas:
+		"cabecera cabecera cabecera"
+		"izquierda contenido derecha"
+		"izquierda pie pie";
+	gap: 5px;
+	width: 90%;
+	margin: 20px auto;
+}
+
+/* cada caja va a su zona */
+.cabecera {
+	grid-area: cabecera;
+	background-color: #f1f1f1;
+	text-align: center;
+	padding: 20px;
+}
+
+.izquierda {
+	grid-area: izquierda;
+	background-color: #cccccc;
+	padding: 10px;
+}
+
+.contenido {
+	grid-area: contenido;
+	background-color: #e0e0e0;
+	padding: 10px;
+	height: 200px;
+}
+
+.derecha {
+	grid-area: derecha;
+	background-color: #cccccc;
+	padding: 10px;
+}
+
+.pie {
+	grid-area: pie;
+	background-color: #fde2e2;
+	padding: 10px;
+}
+
+p {
+	font-size: 0.8rem;
+}
